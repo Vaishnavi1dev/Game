@@ -23,7 +23,7 @@ Move your hand left and right in front of your webcam to control the basket and 
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/coin-catcher-hand-control.git
+git clone https://github.com/Vaishnavi1dev/coin-catcher-hand-control.git
 cd coin-catcher-hand-control
 ```
 
