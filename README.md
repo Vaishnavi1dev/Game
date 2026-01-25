@@ -4,12 +4,12 @@ A modern coin-catching game featuring real-time hand tracking control. Move your
 
 ## ✨ Features
 
-- ** Hand Tracking**: Computer vision-powered hand control using MediaPipe
-- ** Keyboard Backup**: Arrow keys for reliable control
-- ** Progressive Difficulty**: Speed increases continuously as you score
-- ** Visual Effects**: Particle systems, screen shake, and smooth animations
-- ** Audio Feedback**: Dynamic sound effects with volume scaling
-- ** Play Again**: Instant restart with SPACE key
+- **Hand Tracking**: Computer vision-powered hand control using MediaPipe
+- **Keyboard Backup**: Arrow keys for reliable control
+- **Progressive Difficulty**: Speed increases continuously as you score
+- **Visual Effects**: Particle systems, screen shake, and smooth animations
+- **Audio Feedback**: Dynamic sound effects with volume scaling
+- **Play Again**: Instant restart with SPACE key
 
 ## 🚀 Quick Start
 
