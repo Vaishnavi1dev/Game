@@ -9,7 +9,6 @@ venv/
 ENV/
 build/
 develop-eggs/
-dist/
 downloads/
 eggs/
 .eggs/
@@ -22,6 +21,7 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.spec
 
 # IDE
 .vscode/
@@ -33,3 +33,6 @@ wheels/
 # OS
 .DS_Store
 Thumbs.db
+
+# Executable too large for GitHub (516MB > 100MB limit)
+dist/
